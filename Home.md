@@ -26,8 +26,10 @@
 - Storing configuration in the environment separate from code is based on The Twelve-Factor App methodology.
 
 ## Client-side
-
 ### Basic Setup: React + Webpack + Babel
+
+#### React
+- open source library to create reusable views
 
 #### Compiler (Babel)
 - transpiles ES6 javascript to ES5 for backward compatibility with older browsers. 

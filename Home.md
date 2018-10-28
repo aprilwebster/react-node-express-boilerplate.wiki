@@ -3,7 +3,7 @@
 ### Router (Express)
 - routing middleware for Node.js
 - provides HTTP utility methods and middleware to create an API (routes)
-   - declarative routing - app.GET(), app.POST()
+   - declarative routing - `app.GET()`, `app.POST()`
 
 ### Logging (Winston + Morgan)
 - winston: general logging middleware

@@ -1,6 +1,6 @@
 ## Server-side
 
-### Router (Express)
+### Express
 - routing middleware for Node.js
 - provides HTTP utility methods and middleware to create an API (routes)
    - declarative routing - `app.GET()`, `app.POST()`
@@ -8,16 +8,17 @@
 ### Body-parser
 - used to parse form data in POST requests into the req.body object
 
-### Logging (Winston + Morgan)
+### Logging (Winston + Morgan) (optional)
 - winston: general logging middleware
 - morgan: HTTP request logging middleware
 
-### Testing
+### Testing (optional)
 #### Test runner (e.g., Mocha)
 #### Assertion library (e.g., Chai)
 
 ### Other useful server-side middleware
-- dotenv.js: loads env variables from a .env file into process.env.  Storing configuration in the environment separate from code is based on The Twelve-Factor App methodology.
+- dotenv.js: loads env variables from a .env file into process.env.  
+- Storing configuration in the environment separate from code is based on The Twelve-Factor App methodology.
 
 ## Client-side
 

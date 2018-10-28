@@ -19,18 +19,37 @@
 
 ## Client-side
 
-### Compiler (Babel)
+### Basic Setup: React + Webpack + Babel
+- 
+
+#### Compiler (Babel)
 - transpiles ES6 javascript to ES5 for backward compatibility with older browsers. 
 
-### Bundler
+#### Bundler
 (e.g., webpack, Browserify)
 - let's you write modular code for your client and then bundle it together into small packages to optimize load time
 
-### React Router
-- standard routing library for React that provides a collection of navigational components
-- features
+### Additional middleware for the client side
+### React Router: routing for the client side
+- provides a collection of navigational components
+- sample functionality:
    - keeps UI in sync with URL - how?
-   - bookmarkable URLs for web app
+   - bookmarkable URLs
    - lazy code loading - why?
    - dynamic route matching ?
 
+### Redux: application state management
+
+#### 
+store - object that stores immutable application state
+actions - possible state changes
+reducers - functions that update current state given a specified action
+Reducers
+one for each REST endpoint (benchmarks, benchmark, etc)
+Actions
+each reducer will map to a several possible actions (??)
+4 types of async actions:
+REQUEST: action that triggers the respective reducer and shows loading
+SUCCESS: shows results of an action
+FAILURE: shows an error
+CLEAR: resets the redux state for a store object

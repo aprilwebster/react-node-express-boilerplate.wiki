@@ -28,16 +28,16 @@
 ## Client-side
 
 ### Basic Setup: React + Webpack + Babel
-#### Browserify
-- let's you write client-side code that uses `require` in the same way that you would use it in Node
-   - browsers don't have the `require` method defined
 
 #### Compiler (Babel)
 - transpiles ES6 javascript to ES5 for backward compatibility with older browsers. 
 
-#### Bundler
-(e.g., webpack, Browserify)
+#### Weback: bundler
+- alternative is Browserify?
 - let's you write modular code for your client and then bundle it together into small packages to optimize load time
+- under the hood it builds a dependency graph when it processes your application
+   - it starts from a list of modules defined in its config file (webpack.config.js) and recursively builds a dependency graph that includes every module your application needs, then packages all of those modules into a small number of bundles to be loaded by the browser.
+- let's you write client-side code that uses `require` in the same way that you would use it in Node; browsers don't have the `require` method defined
 
 ### Additional middleware for the client side
 

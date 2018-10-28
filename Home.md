@@ -7,6 +7,11 @@
 
 ### Body-parser
 - used to parse form data in POST requests into the req.body object
+- [parsers available with `body-parser`](https://www.npmjs.com/package/body-parser)
+   - JSON body parser
+   - Raw body parser
+   - Text body parser
+   - URL-encoded form body parser
 
 ### Logging (Winston + Morgan) (optional)
 - winston: general logging middleware

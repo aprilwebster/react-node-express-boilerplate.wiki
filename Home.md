@@ -5,7 +5,7 @@
 - provides HTTP utility methods and middleware to create an API (routes)
    - declarative routing - `app.GET()`, `app.POST()`
 
-### Body-parser
+### `body-parser`
 - used to parse form data in POST requests into the req.body object
 - [parsers available with `body-parser`](https://www.npmjs.com/package/body-parser)
    - JSON body parser

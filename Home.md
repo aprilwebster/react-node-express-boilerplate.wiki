@@ -28,7 +28,9 @@
 ## Client-side
 
 ### Basic Setup: React + Webpack + Babel
-- 
+#### Browserify
+- let's you write client-side code that uses `require` in the same way that you would use it in Node
+   - browsers don't have the `require` method defined
 
 #### Compiler (Babel)
 - transpiles ES6 javascript to ES5 for backward compatibility with older browsers. 
@@ -38,6 +40,7 @@
 - let's you write modular code for your client and then bundle it together into small packages to optimize load time
 
 ### Additional middleware for the client side
+
 ### React Router: routing for the client side
 - provides a collection of navigational components
 - sample functionality:

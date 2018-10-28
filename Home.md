@@ -38,6 +38,7 @@
 - under the hood it builds a dependency graph when it processes your application
    - it starts from a list of modules defined in its config file (webpack.config.js) and recursively builds a dependency graph that includes every module your application needs, then packages all of those modules into a small number of bundles to be loaded by the browser.
 - let's you write client-side code that uses `require` in the same way that you would use it in Node; browsers don't have the `require` method defined
+- https://auth0.com/blog/webpack-a-gentle-introduction/
 
 ### Additional middleware for the client side
 

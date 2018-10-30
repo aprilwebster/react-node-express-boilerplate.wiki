@@ -60,6 +60,10 @@
 - let's you write client-side code that uses `require` in the same way that you would use it in Node; browsers don't have the `require` method defined
 - https://auth0.com/blog/webpack-a-gentle-introduction/
 
+Setup
+- add a `dist` folder to the project root
+- will contain everything you need to publish your web app to a hosting server: the HTML and JS files to serve your app.
+
 ### Additional middleware for the client side
 
 ### React Router: routing for the client side

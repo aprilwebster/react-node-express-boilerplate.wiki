@@ -13,10 +13,10 @@
   ]
 ```
 - eslint modules
-   - `eslint-plugin-react`
-   - `eslint-plugin-import`
-   - `eslint-plugin-jsx-a11y`
-- add in modules for testint
+   - `eslint-plugin-react` - extends ESLint rules to cover React
+   - `eslint-plugin-import` - 
+   - `eslint-plugin-jsx-a11y` - plugin checker for a rule called react-a11y; identifies accessibility issues in React
+- add in modules for testing
    - `mocha`
 - rule levels
    - "off" or 0 - turn the rule off

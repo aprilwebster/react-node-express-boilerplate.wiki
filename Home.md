@@ -7,6 +7,10 @@
 
 ### Linting
 `eslint-plugin-react`, `eslint-plugin-import`, `eslint-plugin-jsx-a11y`
+- rule levels
+   - "off" or 0 - turn the rule off
+   - "warn" or 1 - turn the rule on as a warning (doesn’t affect exit code)
+   - "error" or 2 - turn the rule on as an error (exit code is 1 when triggered)
 
 ### `body-parser`
 - used to parse form data in POST requests into the req.body object

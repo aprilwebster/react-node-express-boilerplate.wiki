@@ -6,7 +6,10 @@
    - declarative routing - `app.GET()`, `app.POST()`
 
 ### Linting
-`eslint-plugin-react`, `eslint-plugin-import`, `eslint-plugin-jsx-a11y`
+- useful eslint modules
+   - `eslint-plugin-react`
+   - `eslint-plugin-import
+   - `eslint-plugin-jsx-a11y`
 - rule levels
    - "off" or 0 - turn the rule off
    - "warn" or 1 - turn the rule on as a warning (doesn’t affect exit code)

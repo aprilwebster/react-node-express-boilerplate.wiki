@@ -6,10 +6,18 @@
    - declarative routing - `app.GET()`, `app.POST()`
 
 ### Linting
-- useful eslint modules
+- the `plugins key` must be added to the `.eslintrc.json`; it's required to enable the React plugin
+```
+"plugins": [
+    "react"
+  ]
+```
+- eslint modules
    - `eslint-plugin-react`
-   - `eslint-plugin-import
+   - `eslint-plugin-import`
    - `eslint-plugin-jsx-a11y`
+- add in modules for testint
+   - `mocha`
 - rule levels
    - "off" or 0 - turn the rule off
    - "warn" or 1 - turn the rule on as a warning (doesn’t affect exit code)
